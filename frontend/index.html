@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OCR Extraction & Verification Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>OCR Extraction & Verification Demo</h1>
+      <section>
+        <h2>Step 1 · Upload document</h2>
+        <form id="extractForm">
+          <label>
+            Document (PDF / Image)
+            <input type="file" name="document" accept=".pdf,image/*" required />
+          </label>
+          <label>
+            Language hint
+            <select name="language_hint">
+              <option value="en" selected>English</option>
+              <option value="hi">Hindi</option>
+            </select>
+          </label>
+          <label>
+            Model variant
+            <select name="model_variant">
+              <option value="printed" selected>Printed</option>
+              <option value="handwritten">Handwritten</option>
+            </select>
+          </label>
+          <button type="submit">Extract</button>
+        </form>
+        <pre id="extractOutput"></pre>
+      </section>
+
+      <section>
+        <h2>Step 2 · Verify form data</h2>
+        <form id="verifyForm">
+          <label>
+            Document (PDF / Image)
+            <input type="file" name="document" accept=".pdf,image/*" required />
+          </label>
+          <label>
+            Form data (JSON)
+            <textarea
+              name="submitted_data"
+              rows="6"
+              placeholder='{"name": "Ananya Sharma"}'
+              required
+            ></textarea>
+          </label>
+          <label>
+            Language hint
+            <select name="language_hint">
+              <option value="en" selected>English</option>
+              <option value="hi">Hindi</option>
+            </select>
+          </label>
+          <label>
+            Model variant
+            <select name="model_variant">
+              <option value="printed" selected>Printed</option>
+              <option value="handwritten">Handwritten</option>
+            </select>
+          </label>
+          <button type="submit">Verify</button>
+        </form>
+        <pre id="verifyOutput"></pre>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
+

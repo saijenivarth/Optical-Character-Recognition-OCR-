@@ -1,0 +1,36 @@
+# OS / editor
+Thumbs.db
+*.DS_Store
+.vscode/
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model caches & artifacts
+.cache/
+cache/
+checkpoints/
+
+# Environment / secrets
+.env
+.env.*
+
+# Generated files
+*.log
+*.sqlite3
+*.db
+
+# Node / frontend tooling
+node_modules/
+dist/
+build/
+
+# Temporary
+*.tmp
+*.swp
+
+# REST client state
+.httpyac/
